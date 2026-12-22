@@ -1,8 +1,8 @@
 # One Egg, One Seriously Upgraded Breakfast
 
 ![make.fun bounty](https://make.fun/badge/u-bryanphan-one-egg-one-seriously-upgraded-breakfast-1583d21e.svg)
-![rank](https://make.fun/badge/kshsbbsn/oneliner12-egg/rank.svg)
-![reward](https://make.fun/badge/kshsbbsn/oneliner12-egg/reward.svg)
+![rank](https://make.fun/badge/u-bryanphan-one-egg-one-seriously-upgraded-breakfast-1583d21e/kshsbbsn/oneliner12-egg/rank.svg)
+![reward](https://make.fun/badge/u-bryanphan-one-egg-one-seriously-upgraded-breakfast-1583d21e/kshsbbsn/oneliner12-egg/reward.svg)
 
 A make.fun bounty entry: one plain egg, upgraded into a quick breakfast with one smart addition.
 
